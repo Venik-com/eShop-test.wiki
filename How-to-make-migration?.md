@@ -1,7 +1,7 @@
 ## Step 1:
 Check ur project in console
 
-![PM](https://cloud.mail.ru/public/WKZt/HiDLFnKxg)
+![PM](https://github.com/Venik-com/eShop/blob/main/images_for_repository/PM.PNG)
 
 ## Step 2:
 In PM console write
